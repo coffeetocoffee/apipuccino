@@ -3603,6 +3603,24 @@
     "added": "2026-08-29"
   },
   {
+    "name": "Korea Public Events",
+    "slug": "korea-public-events",
+    "url": "https://maldives7700-commits.github.io/api/v1/index.json",
+    "probe": {
+      "method": "GET",
+      "expectedStatus": 200,
+      "expectedContentType": "application/json",
+      "expectedJsonPath": "$.counts.events",
+      "timeoutMs": 8000
+    },
+    "auth": "none",
+    "category": "government",
+    "cors": "yes",
+    "docs": "https://maldives7700-commits.github.io/llms.txt",
+    "openapiUrl": "https://maldives7700-commits.github.io/openapi.json",
+    "added": "2026-12-29"
+  },
+  {
     "name": "Kroki",
     "slug": "kroki",
     "url": "https://kroki.io",
